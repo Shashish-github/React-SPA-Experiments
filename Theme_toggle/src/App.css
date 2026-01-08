@@ -1,0 +1,41 @@
+.app {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.card {
+  padding: 40px 50px;
+  border-radius: 12px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  text-align: center;
+  background-color: rgba(128, 128, 128, 0.05);
+}
+
+.dark .card {
+  border-color: rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
